@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProTax 1040 — Secure Tax Preparation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .icon { width: 20px; height: 20px; display:inline-block; }
+  </style>
+</head>
+<body class="bg-white text-slate-900">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-white/80 border-b">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="w-9 h-9 rounded-xl bg-blue-800 text-white grid place-items-center font-bold">PT</div>
+        <span class="font-semibold">ProTax 1040</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#features" class="hover:text-blue-800">Features</a>
+        <a href="#how" class="hover:text-blue-800">How it works</a>
+        <a href="#pricing" class="hover:text-blue-800">Pricing</a>
+        <a href="#contact" class="hover:text-blue-800">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="openUpload" class="px-3 py-2 rounded-xl border text-sm hover:border-blue-800">Upload Docs</button>
+        <a href="#contact" class="px-3 py-2 rounded-xl bg-blue-800 text-white text-sm">Book a Call</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-blue-50 via-white to-red-50 pointer-events-none"></div>
+    <div class="relative max-w-6xl mx-auto px-4 py-16 md:py-24">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">
+            Fast, secure tax preparation—upload your documents in minutes
+          </h1>
+          <p class="mt-4 text-slate-700">
+            We help individuals and small businesses file accurately and on time. Bank‑level encryption, E‑Sign, and IRS‑compliant retention.
+          </p>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <button id="openUpload2" class="px-4 py-3 rounded-2xl bg-blue-800 hover:bg-blue-900 text-white flex items-center gap-2">
+              <!-- upload icon -->⬆️ Upload Documents
+            </button>
+            <a href="#how" class="px-4 py-3 rounded-2xl border flex items-center gap-2 hover:border-blue-800">
+              See how it works ➜
+            </a>
+          </div>
+          <div class="mt-6 flex items-center gap-6 text-sm text-slate-700">
+            <div class="flex items-center gap-2">🔒 Encryption at rest & in transit</div>
+            <div class="flex items-center gap-2">🧿 MFA logins</div>
+          </div>
+        </div>
+        <div class="bg-white rounded-3xl p-6 shadow-sm border">
+          <h3 class="text-xl font-semibold">Start your return</h3>
+          <p class="text-sm text-slate-600 mt-1">Answer a few questions, then upload securely.</p>
+          <form class="mt-4 grid grid-cols-1 gap-3">
+            <input class="px-3 py-2 rounded-xl border" placeholder="Full name" />
+            <input type="email" class="px-3 py-2 rounded-xl border" placeholder="Email" />
+            <input class="px-3 py-2 rounded-xl border" placeholder="Phone" />
+            <select class="px-3 py-2 rounded-xl border">
+              <option>Filing as: Individual</option>
+              <option>Filing as: Business</option>
+            </select>
+            <button type="button" id="openUpload3" class="mt-2 px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white">Continue to Secure Upload</button>
+          </form>
+          <p class="text-xs text-slate-500 mt-3">
+            By continuing you consent to receive SMS/email about your return. Message/data rates may apply.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust bar -->
+  <div class="bg-blue-800 text-white">
+    <div class="max-w-6xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-sm">
+      <div class="flex items-center gap-2">🛡️ IRS-compliant storage</div>
+      <div class="flex items-center gap-2">🔐 Multi-factor authentication</div>
+      <div class="flex items-center gap-2">📝 E-sign ready</div>
+      <div class="flex items-center gap-2">✅ SOC 2-ready vendors</div>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <section id="features" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-2xl md:text-3xl font-bold">Everything you need for a smooth tax season</h2>
+    <div class="mt-8 grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-white rounded-2xl p-5 border shadow-sm">
+        <div class="w-9 h-9 rounded-xl bg-blue-50 grid place-items-center mb-3">🛡️</div>
+        <p class="font-semibold">Bank-level security</p>
+        <p class="text-sm text-slate-600 mt-1">TLS 1.2+ in transit, AES-256 at rest, role-based access.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 border shadow-sm">
+        <div class="w-9 h-9 rounded-xl bg-blue-50 grid place-items-center mb-3">⬆️</div>
+        <p class="font-semibold">Simple uploads</p>
+        <p class="text-sm text-slate-600 mt-1">Drag & drop PDFs, images, and docs from any device.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 border shadow-sm">
+        <div class="w-9 h-9 rounded-xl bg-blue-50 grid place-items-center mb-3">📄</div>
+        <p class="font-semibold">Smart checklist</p>
+        <p class="text-sm text-slate-600 mt-1">Auto prompts: W‑2, 1099, 1098‑T, Schedule C, and more.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 border shadow-sm">
+        <div class="w-9 h-9 rounded-xl bg-blue-50 grid place-items-center mb-3">🔐</div>
+        <p class="font-semibold">Client portal</p>
+        <p class="text-sm text-slate-600 mt-1">Track status, e-sign engagement letters, message securely.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="bg-gradient-to-r from-white via-red-50 to-white border-y">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-bold">How it works</h2>
+      <div class="mt-8 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="rounded-2xl p-5 border">
+          <div class="w-8 h-8 rounded-full bg-red-600 text-white grid place-items-center font-semibold">1</div>
+          <p class="font-semibold mt-3">Create your account</p>
+          <p class="text-sm text-slate-600 mt-1">We verify your email/phone and enable MFA for security.</p>
+        </div>
+        <div class="rounded-2xl p-5 border">
+          <div class="w-8 h-8 rounded-full bg-red-600 text-white grid place-items-center font-semibold">2</div>
+          <p class="font-semibold mt-3">Upload your documents</p>
+          <p class="text-sm text-slate-600 mt-1">Use our encrypted uploader or snap photos from your phone.</p>
+        </div>
+        <div class="rounded-2xl p-5 border">
+          <div class="w-8 h-8 rounded-full bg-red-600 text-white grid place-items-center font-semibold">3</div>
+          <p class="font-semibold mt-3">We prepare & review</p>
+          <p class="text-sm text-slate-600 mt-1">A licensed pro prepares your return and requests anything missing.</p>
+        </div>
+        <div class="rounded-2xl p-5 border">
+          <div class="w-8 h-8 rounded-full bg-red-600 text-white grid place-items-center font-semibold">4</div>
+          <p class="font-semibold mt-3">E‑sign & file</p>
+          <p class="text-sm text-slate-600 mt-1">Approve, e-sign, and we e-file. Copies stored securely for 3+ years.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-2xl md:text-3xl font-bold">Transparent pricing</h2>
+    <div class="mt-8 grid md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-6 border shadow-sm flex flex-col">
+        <p class="font-semibold">Basic 1040</p>
+        <p class="text-3xl font-extrabold mt-2 text-blue-800">$149</p>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li class="flex items-center gap-2">✅ W‑2 income</li>
+          <li class="flex items-center gap-2">✅ Standard deduction</li>
+          <li class="flex items-center gap-2">✅ E-file included</li>
+        </ul>
+        <a href="#contact" class="mt-6 px-4 py-2 rounded-xl bg-blue-800 hover:bg-blue-900 text-white text-center">Get started</a>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border shadow-sm flex flex-col">
+        <p class="font-semibold">Self‑Employed</p>
+        <p class="text-3xl font-extrabold mt-2 text-blue-800">$349</p>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li class="flex items-center gap-2">✅ Schedule C</li>
+          <li class="flex items-center gap-2">✅ Home office & mileage</li>
+          <li class="flex items-center gap-2">✅ Quarterly estimates</li>
+        </ul>
+        <a href="#contact" class="mt-6 px-4 py-2 rounded-xl bg-blue-800 hover:bg-blue-900 text-white text-center">Get started</a>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border shadow-sm flex flex-col">
+        <p class="font-semibold">Business</p>
+        <p class="text-3xl font-extrabold mt-2 text-blue-800">$799+</p>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li class="flex items-center gap-2">✅ S‑Corp/Partnership</li>
+          <li class="flex items-center gap-2">✅ Bookkeeping tie‑out</li>
+          <li class="flex items-center gap-2">✅ Payroll & 1099s</li>
+        </ul>
+        <a href="#contact" class="mt-6 px-4 py-2 rounded-xl bg-blue-800 hover:bg-blue-900 text-white text-center">Get started</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="max-w-6xl mx-auto px-4 py-16">
+    <div class="bg-gradient-to-r from-blue-800 to-red-600 text-white rounded-3xl p-8 md:p-12 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h3 class="text-2xl md:text-3xl font-bold">Ready to file?</h3>
+        <p class="mt-2 text-white/90">Open your secure portal and upload your documents now.</p>
+      </div>
+      <div class="flex md:justify-end items-center gap-3">
+        <button id="openUpload4" class="px-4 py-3 rounded-2xl bg-white text-blue-900 font-medium">Upload securely</button>
+        <a href="#contact" class="px-4 py-3 rounded-2xl border border-white/40">Questions?</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-blue-950 text-white">
+    <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-3 gap-8">
+      <div>
+        <div class="w-10 h-10 rounded-xl bg-white text-blue-900 grid place-items-center font-bold">PT</div>
+        <p class="text-sm mt-3 opacity-90">Direct Tax Solutions • ProTax 1040</p>
+        <p class="text-sm opacity-90">Orlando, FL</p>
+      </div>
+      <div>
+        <p class="font-semibold">Contact</p>
+        <div class="mt-3 space-y-2 text-sm opacity-90">
+          <p>📞 1-800-341-6892</p>
+          <p>✉️ contact@mydirectsolutions.com</p>
+        </div>
+      </div>
+      <div>
+        <p class="font-semibold">Legal</p>
+        <ul class="mt-3 space-y-2 text-sm opacity-90">
+          <li><a class="underline" href="#">Privacy Policy</a></li>
+          <li><a class="underline" href="#">Client Agreement</a></li>
+          <li><a class="underline" href="#">Data Security</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center text-xs opacity-80 py-6">© <span id="year"></span> ProTax 1040. All rights reserved.</div>
+  </footer>
+
+  <!-- Upload Modal -->
+  <div id="modal" class="hidden fixed inset-0 bg-black/50 items-center justify-center p-4 z-50">
+    <div class="w-full max-w-2xl bg-white rounded-2xl shadow-xl">
+      <div class="p-6 border-b flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <div class="w-5 h-5 text-blue-700">🔐</div>
+          <h3 class="text-lg font-semibold">Secure Document Upload (Demo)</h3>
+        </div>
+        <button id="closeModal" class="text-slate-500 hover:text-slate-700">✕</button>
+      </div>
+      <div class="p-6">
+        <div id="drop" class="border-2 border-dashed rounded-2xl p-8 text-center bg-blue-50 border-blue-300">
+          <div class="w-10 h-10 mx-auto mb-3 text-blue-700 text-2xl">⬆️</div>
+          <p class="font-medium">Drag & drop files here</p>
+          <p class="text-sm text-slate-600">PDF, JPG/PNG, DOC/DOCX • up to 25 MB each</p>
+          <div class="mt-4">
+            <label class="inline-flex items-center px-4 py-2 rounded-xl bg-blue-700 text-white cursor-pointer">
+              <input type="file" id="fileInput" class="hidden" multiple />
+              Choose files
+            </label>
+          </div>
+        </div>
+        <div id="fileList" class="hidden mt-4 bg-slate-100 rounded-xl p-4 max-h-48 overflow-auto">
+          <p class="font-medium mb-2">Files ready:</p>
+          <ul id="filesUl" class="space-y-1 text-sm"></ul>
+        </div>
+        <div class="mt-6 flex items-center justify-between">
+          <button id="clearBtn" class="px-4 py-2 rounded-xl border">Clear</button>
+          <button id="submitBtn" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white">Submit securely</button>
+        </div>
+        <p id="status" class="mt-3 text-sm text-slate-700"></p>
+        <p class="mt-6 text-xs text-slate-500">
+          By uploading, you agree to our <a href="#" class="underline">Privacy Policy</a> and <a href="#" class="underline">Client Agreement</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const modal = document.getElementById('modal');
+    const openers = [document.getElementById('openUpload'), document.getElementById('openUpload2'), document.getElementById('openUpload3'), document.getElementById('openUpload4')];
+    const closer = document.getElementById('closeModal');
+    const drop = document.getElementById('drop');
+    const fileInput = document.getElementById('fileInput');
+    const fileList = document.getElementById('fileList');
+    const filesUl = document.getElementById('filesUl');
+    const clearBtn = document.getElementById('clearBtn');
+    const submitBtn = document.getElementById('submitBtn');
+    const statusEl = document.getElementById('status');
+    let files = [];
+
+    openers.forEach(btn => btn && btn.addEventListener('click', () => { modal.classList.remove('hidden'); modal.classList.add('flex'); }));
+    closer.addEventListener('click', () => { modal.classList.add('hidden'); modal.classList.remove('flex'); files=[]; renderFiles(); statusEl.textContent=''; });
+
+    function prevent(e){ e.preventDefault(); e.stopPropagation(); }
+    ['dragenter','dragover','dragleave','drop'].forEach(evt => drop.addEventListener(evt, prevent));
+    drop.addEventListener('drop', (e) => {
+      const list = Array.from(e.dataTransfer.files||[]);
+      handleFiles(list);
+    });
+    fileInput.addEventListener('change', (e)=> handleFiles(Array.from(e.target.files||[])));
+
+    function handleFiles(list){
+      const allowed = ['application/pdf','image/jpeg','image/png','application/msword','application/vnd.openxmlformats-officedocument.wordprocessingml.document'];
+      const maxSize = 25*1024*1024;
+      const ok = list.filter(f => allowed.includes(f.type) && f.size<=maxSize);
+      const rejected = list.filter(f => !allowed.includes(f.type) || f.size>maxSize);
+      files = files.concat(ok);
+      if(rejected.length){ statusEl.textContent='Some files were skipped (type/size limits).'; }
+      renderFiles();
+    }
+    function renderFiles(){
+      filesUl.innerHTML = '';
+      if(files.length){ fileList.classList.remove('hidden'); } else { fileList.classList.add('hidden'); }
+      files.forEach(f => {
+        const li = document.createElement('li');
+        li.className = 'flex items-center justify-between';
+        li.innerHTML = `<span class="truncate mr-2">${f.name}</span><span class="text-slate-500">${(f.size/1024/1024).toFixed(2)} MB</span>`;
+        filesUl.appendChild(li);
+      });
+    }
+    clearBtn.addEventListener('click', ()=>{ files=[]; renderFiles(); statusEl.textContent=''; });
+    submitBtn.addEventListener('click', ()=>{
+      if(!files.length){ statusEl.textContent='Add at least one file.'; return; }
+      statusEl.textContent='Encrypting & uploading… (demo)';
+      setTimeout(()=>{
+        files=[]; renderFiles();
+        statusEl.textContent='Uploaded securely. We’ll notify you by email. (demo)';
+      }, 1000);
+    });
+  </script>
+</body>
+</html>
